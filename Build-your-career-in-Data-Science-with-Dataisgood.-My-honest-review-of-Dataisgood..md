@@ -6,5 +6,5 @@ The best part? Dataisgood's learners have a great track record of success. Count
 
 At Dataisgood, they're passionate about making world-class tech education accessible to everyone, no matter where they are. They don't just want to facilitate learning - they want to instill a passion for the subject and help learners become lifelong explorers. By joining Dataisgood's job-guaranteed data science program, you're not just investing in your career - you're embarking on an exciting journey of discovery and growth.
 
-So, if you're looking for a program that will equip you with the skills and knowledge you need to succeed in the tech industry, look no further than Dataisgood. Visit their reviews page to read more about the experiences of learners and their successful career transitions. Join today and take the first step towards a brighter future in data science!
-https://dataisgood.com/dataisgood-review
+So, if you're looking for a program that will equip you with the skills and knowledge you need to succeed in the tech industry, look no further than Dataisgood. Visit their reviews page to read more about the experiences of learners and their successful career transitions. Join today and take the first step towards a brighter future in data science! read more dataisgood reviews
+https://dataisgood.com/dataisgood-reviews
